@@ -1,0 +1,41 @@
+{
+  "config": {
+    "flow_title": "{name}",
+    "step": {
+      "user": {
+        "title": "OpenCore-server",
+        "description": "Het adres van je OpenCore-server op dit netwerk, bijvoorbeeld {example}.",
+        "data": { "url": "Adres" }
+      },
+      "credentials": {
+        "title": "Aanmelden bij {server}",
+        "description": "Meld je aan met een OpenCore-account op {url}. Home Assistant wordt een van de apparaten van het account; de zones die dit account mag gebruiken worden mediaspelers.",
+        "data": { "username": "Gebruikersnaam", "password": "Wachtwoord" }
+      },
+      "totp": {
+        "title": "Tweestapscode",
+        "description": "Dit account meldt zich aan met een code uit de authenticator-app.",
+        "data": { "totp": "Code" }
+      },
+      "reauth_confirm": {
+        "title": "Opnieuw aanmelden",
+        "description": "OpenCore op {url} vraagt {username} om opnieuw aan te melden.",
+        "data": { "password": "Wachtwoord" }
+      }
+    },
+    "error": {
+      "cannot_connect": "Op dit adres antwoordt geen OpenCore-server.",
+      "setup_required": "Deze OpenCore-server is nog niet ingericht: maak het eerste account aan in de web-app.",
+      "no_local_accounts": "Deze server staat alleen single sign-on toe, en dat kan Home Assistant niet gebruiken.",
+      "invalid_auth": "Verkeerde gebruikersnaam of wachtwoord.",
+      "invalid_totp": "Verkeerde code.",
+      "totp_required": "Er is een tweestapscode nodig."
+    },
+    "abort": {
+      "already_configured": "Dit OpenCore-account is al ingesteld.",
+      "cannot_connect": "Op het aangekondigde adres antwoordt geen OpenCore-server.",
+      "reauth_successful": "Opnieuw aangemeld.",
+      "wrong_account": "Dat is een ander account dan eerst."
+    }
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "config": {
+    "flow_title": "{name}",
+    "step": {
+      "user": {
+        "title": "OpenCore server",
+        "description": "The address of your OpenCore server on this network, for example {example}.",
+        "data": { "url": "Address" }
+      },
+      "credentials": {
+        "title": "Sign in to {server}",
+        "description": "Sign in with an OpenCore account at {url}. Home Assistant becomes one of the account's devices; the zones this account may use become media players.",
+        "data": { "username": "Username", "password": "Password" }
+      },
+      "totp": {
+        "title": "Two-factor code",
+        "description": "This account signs in with a code from its authenticator app.",
+        "data": { "totp": "Code" }
+      },
+      "reauth_confirm": {
+        "title": "Sign in again",
+        "description": "OpenCore at {url} asks {username} to sign in again.",
+        "data": { "password": "Password" }
+      }
+    },
+    "error": {
+      "cannot_connect": "No OpenCore server answers at this address.",
+      "setup_required": "This OpenCore server is not set up yet: create the first account in its web app.",
+      "no_local_accounts": "This server only allows single sign-on, which Home Assistant cannot use.",
+      "invalid_auth": "Wrong username or password.",
+      "invalid_totp": "Wrong code.",
+      "totp_required": "A two-factor code is needed."
+    },
+    "abort": {
+      "already_configured": "This OpenCore account is already set up.",
+      "cannot_connect": "No OpenCore server answers at the address it advertised.",
+      "reauth_successful": "Signed in again.",
+      "wrong_account": "That is a different account than before."
+    }
+  }
+}

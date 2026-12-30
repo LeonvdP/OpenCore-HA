@@ -1,0 +1,14 @@
+{
+  "domain": "opencore",
+  "name": "OpenCore",
+  "codeowners": ["@LeonvdP"],
+  "config_flow": true,
+  "dependencies": [],
+  "documentation": "https://github.com/LeonvdP/OpenCore-HA",
+  "integration_type": "hub",
+  "iot_class": "local_push",
+  "issue_tracker": "https://github.com/LeonvdP/OpenCore-HA/issues",
+  "requirements": [],
+  "version": "0.16.2",
+  "zeroconf": ["_opencore._tcp.local."]
+}
