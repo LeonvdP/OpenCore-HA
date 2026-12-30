@@ -1,6 +1,7 @@
 {
   "domain": "opencore",
   "name": "OpenCore",
+  "categories": ["media_entertainment.music_radio_services", "media_entertainment.speakers_audio"],
   "codeowners": ["@LeonvdP"],
   "config_flow": true,
   "dependencies": [],
